@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, user-scalable=yes">
+    <title>Queen Orange - Premium Women & Babies Clothing</title>
+    <meta name="description" content="Shop the latest collection of women's nightwear, loungewear, and babies dresses at Queen Orange. Premium quality clothing with style and comfort.">
+    <meta name="theme-color" content="#6D4C41">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="header-announcement">
+            <div class="container">
+                <p class="announcement-text">Free Shipping on Orders Above ₹999 | COD Available ✨</p>
+            </div>
+        </div>
+        <nav class="header-main">
+            <div class="container">
+                <div class="nav-wrapper">
+                <a href="index.html" class="logo">
+                    <span class="logo-text">Queen Orange</span>
+                </a>
+                
+                <ul class="nav-menu">
+                        <li class="nav-item"><a href="index.html" class="nav-link active">HOME</a></li>
+                        <li class="nav-item"><a href="category.html" class="nav-link">COLLECTION</a></li>
+                        <li class="nav-item"><a href="about.html" class="nav-link">ABOUT</a></li>
+                        <li class="nav-item"><a href="contact.html" class="nav-link">CONTACT</a></li>
+                    </ul>
+                    
+                <div class="nav-actions">
+                    <div class="navbar-search">
+                        <svg class="navbar-search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="m21 21-4.35-4.35"/>
+                        </svg>
+                        <input type="text" class="navbar-search-input" placeholder="Search for products..." id="navbarSearchInput" onkeyup="performSearch(event)">
+                        <div class="navbar-search-results" id="navbarSearchResults"></div>
+                    </div>
+                    <button class="search-btn" onclick="toggleSearchOverlay()" aria-label="Search">
+                        <svg class="search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="11" cy="11" r="8"/>
+                            <path d="m21 21-4.35-4.35"/>
+                        </svg>
+                    </button>
+                    <a href="cart.html" class="cart-btn" aria-label="Shopping cart">
+                        <svg class="cart-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="9" cy="21" r="1"/>
+                            <circle cx="20" cy="21" r="1"/>
+                            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/>
+                        </svg>
+                        <span class="cart-badge">0</span>
+                    </a>
+                    <button class="mobile-menu-toggle" aria-label="Toggle menu">
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                        <span class="hamburger-line"></span>
+                    </button>
+                </div>
+                </div>
+            </div>
+        </nav>
+        
+    </header>
+
+    <!-- Banner Section -->
+    <section class="banner-section">
+        <div class="container">
+            <div class="banner-wrapper">
+                <img src="images/banner.png" alt="Fashion Banner" class="banner-image">
+            </div>
+        </div>
+    </section>
+
+    <!-- Hero Section -->
+    <section class="hero-text-section">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    Find The Best<br/>
+                    <span class="hero-title-gradient">Fashion Style</span><br/>
+                    For You
+                </h1>
+                <p class="hero-description">
+                    Discover timeless elegance and comfort in every piece. 
+                    Premium women's nightwear and adorable babies dresses crafted with care.
+                </p>
+                <div class="hero-actions">
+                    <a href="category.html" class="btn btn-primary">
+                        <span>Shop Now</span>
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#categories" class="btn btn-secondary">
+                        <span>Browse Categories</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="section section-categories" id="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Our Product</h2>
+                <p class="section-subtitle">Explore our exclusive collection</p>
+            </div>
+            <div class="category-grid" id="categoryGrid"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section section-features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <rect x="2" y="5" width="20" height="14" rx="2"/>
+                            <path d="M2 10h20"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Secure Payment</h3>
+                    <p class="feature-description">Rest assured, all transactions are processed securely.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 11l3 3L22 4"/>
+                            <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Easy Returns</h3>
+                    <p class="feature-description">Changed your mind? Return within 7 days—no questions asked.</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+                            <circle cx="9" cy="10" r="1"/>
+                            <circle cx="12" cy="10" r="1"/>
+                            <circle cx="15" cy="10" r="1"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Support Online</h3>
+                    <p class="feature-description">Need help choosing? Our stylists are just a message away.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Products -->
+    <section class="section section-featured">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Deal Of The Day</h2>
+                <p class="section-subtitle">Limited time offers on premium items</p>
+            </div>
+            <div class="featured-products-grid" id="featuredProducts"></div>
+        </div>
+    </section>
+
+    <!-- Bestsellers -->
+    <section class="section section-bestsellers">
+        <div class="container">
+            <div class="bestsellers-header">
+                <div>
+                    <h2 class="section-title">Bestsellers</h2>
+                    <p class="section-subtitle">Most loved by our customers</p>
+                </div>
+                <div class="scroll-buttons">
+                    <button class="scroll-btn scroll-left" onclick="scrollBestsellers('left')" aria-label="Scroll left">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M15 18l-6-6 6-6"/>
+                        </svg>
+                    </button>
+                    <button class="scroll-btn scroll-right" onclick="scrollBestsellers('right')" aria-label="Scroll right">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18l6-6-6-6"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+            <div class="bestsellers-scroll-container">
+                <div class="bestsellers-grid" id="bestsellerProducts"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Customer Stories Section -->
+    <section class="section section-stories">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Real voices. Real looks. Real stories.</h2>
+                <p class="section-subtitle">See what our customers are saying about us</p>
+            </div>
+            <div class="stories-grid">
+                <div class="story-card">
+                    <div class="story-video">
+                        <iframe src="https://www.youtube.com/embed/Eo1TKBlGzYE" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="story-content">
+                        <div class="story-user">
+                            <div class="story-avatar">👗</div>
+                            <div class="story-user-info">
+                                <h4>Priya Sharma</h4>
+                                <p>Verified Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-video">
+                        <iframe src="https://www.youtube.com/embed/w8gRQcEuXsU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="story-content">
+                        <div class="story-user">
+                            <div class="story-avatar">🌸</div>
+                            <div class="story-user-info">
+                                <h4>Ananya Kapoor</h4>
+                                <p>Verified Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-video">
+                        <iframe src="https://www.youtube.com/embed/m-vXRjBN0Qs" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="story-content">
+                        <div class="story-user">
+                            <div class="story-avatar">💕</div>
+                            <div class="story-user-info">
+                                <h4>Meera Patel</h4>
+                                <p>Verified Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-video">
+                        <iframe src="https://www.youtube.com/embed/jfKfPfyJRdk" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="story-content">
+                        <div class="story-user">
+                            <div class="story-avatar">✨</div>
+                            <div class="story-user-info">
+                                <h4>Sneha Reddy</h4>
+                                <p>Verified Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="story-card">
+                    <div class="story-video">
+                        <iframe src="https://www.youtube.com/embed/yXQViqx6GMY" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="story-content">
+                        <div class="story-user">
+                            <div class="story-avatar">👑</div>
+                            <div class="story-user-info">
+                                <h4>Kavya Singh</h4>
+                                <p>Verified Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section section-testimonials">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Genuine Words From Those Who Wear Us.</h2>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Nithya joseph</strong>
+                        <span class="verified-badge">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M9 11l3 3L22 4"/>
+                                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                            </svg>
+                            Verified Buyer
+                        </span>
+                    </div>
+                    <p class="testimonial-text">I had a wonderful experience at the boutique. Got my engagement and wedding blouse stitched by them. Absolutely loved how they recreated the exact design I had asked for. They were always ready to make alterations at our request and the delivery was on time. Highly recommend their service!</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Aleena Ann Thomas</strong>
+                        <span class="verified-badge">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M9 11l3 3L22 4"/>
+                                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                            </svg>
+                            Verified Buyer
+                        </span>
+                    </div>
+                    <p class="testimonial-text">Highly recommend Aham designer boutique for any of your special functions. They usually have a trial fitting session before the final trial and they make sure that all your specific requirements are met. All my fears were put to rest after a consultation with Dinu Elizabeth Roy madam and Janu.</p>
+                </div>
+                
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                        <span class="star">⭐</span>
+                    </div>
+                    <div class="testimonial-author">
+                        <strong>Riya Menon</strong>
+                        <span class="verified-badge">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M9 11l3 3L22 4"/>
+                                <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+                            </svg>
+                            Verified Buyer
+                        </span>
+                    </div>
+                    <p class="testimonial-text">Amazing quality and such comfortable fabrics! The nightwear collection is perfect for both style and comfort. Delivery was fast and the packaging was beautiful. Will definitely order again!</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-content">
+                    <h2 class="cta-title">Join Queen Orange Family</h2>
+                    <p class="cta-description">Get exclusive updates, offers, and new arrivals directly on WhatsApp</p>
+                    <a href="https://wa.me/919876543210?text=Hello%20Queen Orange!%20I%20want%20to%20join%20your%20community." target="_blank" class="btn btn-whatsapp">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                        </svg>
+                        <span>Connect on WhatsApp</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <span class="logo-text">Queen Orange</span>
+                    </div>
+                    <p class="footer-description">Your destination for premium women's nightwear and babies clothing. Quality, comfort, and style in every stitch.</p>
+                    <div class="social-links">
+                        <a href="https://instagram.com" target="_blank" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="https://facebook.com" target="_blank" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/919876543210" target="_blank" class="social-link" aria-label="WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="category.html">Shop All</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Information</h4>
+                    <ul class="footer-links">
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                        <li><a href="terms.html">Terms & Conditions</a></li>
+                        <li><a href="category.html">Shipping Info</a></li>
+                        <li><a href="category.html">Returns</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-column">
+                    <h4 class="footer-title">Newsletter</h4>
+                    <p class="footer-newsletter-text">Subscribe for exclusive offers</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault(); subscribeNewsletter(document.getElementById('newsletterEmail').value);">
+                        <input type="email" placeholder="Your email" id="newsletterEmail" class="newsletter-input" required>
+                        <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M5 12h14M12 5l7 7-7 7"/>
+                            </svg>
+                        </button>
+                    </form>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Queen Orange. All rights reserved. Made with ❤️ in India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/919876543210?text=Hello%20Queen Orange!%20I%20have%20a%20question." target="_blank" class="whatsapp-fab" aria-label="Contact us on WhatsApp">
+        <svg class="whatsapp-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+        </svg>
+    </a>
+
+    <!-- Scripts -->
+    <script src="js/data.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/search.js"></script>
+    <script>
+        // Render categories
+        const categoryGrid = document.getElementById('categoryGrid');
+        CATEGORIES.forEach(category => {
+            const categoryCard = document.createElement('div');
+            categoryCard.className = 'category-card';
+            categoryCard.innerHTML = `
+                <div class="category-image">
+                    <img src="${category.image}" alt="${category.name}" loading="lazy">
+                </div>
+                <h3>${category.name}</h3>
+            `;
+            categoryCard.onclick = () => window.location.href = `category.html?category=${category.slug}`;
+            categoryGrid.appendChild(categoryCard);
+        });
+
+        // Render featured products with premium design
+        const featuredProducts = document.getElementById('featuredProducts');
+        getFeaturedProducts().slice(0, 8).forEach(product => {
+            featuredProducts.innerHTML += renderFeaturedProductCard(product);
+        });
+
+        // Render bestseller products with horizontal scroll design
+        const bestsellerProducts = document.getElementById('bestsellerProducts');
+        getBestsellerProducts().slice(0, 8).forEach((product, index) => {
+            bestsellerProducts.innerHTML += renderBestsellerProductCard(product, index + 1);
+        });
+    </script>
+</body>
+</html>
